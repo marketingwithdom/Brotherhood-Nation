@@ -1,0 +1,413 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+
+  /* Futuristic scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(45, 74, 163, 0.3);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(45, 74, 163, 0.5);
+  }
+}
+
+@layer components {
+  /* ====== Premium Cards (Existing) ====== */
+  .card-premium {
+    @apply bg-white rounded-2xl border border-gray-100 shadow-premium transition-all duration-200;
+  }
+  .card-premium:hover {
+    @apply shadow-premium-lg border-gray-200;
+  }
+  .card-dark {
+    @apply bg-brand-gradient rounded-2xl shadow-premium-lg text-white;
+  }
+  .card-gold {
+    @apply bg-gold-gradient rounded-2xl shadow-premium-lg;
+  }
+
+  /* ====== FUTURISTIC / CYBER Variants ====== */
+
+  /* Glass Card — frosted glass with backdrop blur */
+  .card-glass {
+    @apply rounded-2xl border border-white/20 shadow-glass backdrop-blur-xl;
+    background: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.02) 100%);
+  }
+  .card-glass:hover {
+    @apply border-white/30;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2), 0 0 20px rgba(45, 74, 163, 0.1);
+  }
+  .card-glass-dark {
+    @apply rounded-2xl border border-white/5 shadow-glass backdrop-blur-xl;
+    background: linear-gradient(135deg, rgba(15,26,56,0.6) 0%, rgba(11,17,32,0.8) 100%);
+  }
+  .card-glass-dark:hover {
+    @apply border-white/10;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), 0 0 24px rgba(0, 240, 255, 0.08);
+  }
+
+  /* Cyber Card — dark with subtle animated borders */
+  .card-cyber {
+    @apply rounded-2xl border border-brand-800/50 shadow-premium-lg relative overflow-hidden;
+    background: linear-gradient(135deg, #0f1a38 0%, #182234 100%);
+  }
+  .card-cyber::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(0, 240, 255, 0.3), transparent);
+    animation: dataStream 3s linear infinite;
+  }
+
+  /* Stat Card — Cyber variant */
+  .stat-card-cyber {
+    @apply p-6 rounded-2xl border relative overflow-hidden;
+    background: linear-gradient(135deg, rgba(15,26,56,0.7) 0%, rgba(11,17,32,0.9) 100%);
+    border-color: rgba(45, 74, 163, 0.25);
+  }
+  .stat-card-cyber:hover {
+    border-color: rgba(0, 240, 255, 0.3);
+    box-shadow: 0 0 30px rgba(0, 240, 255, 0.08);
+  }
+  .stat-card-cyber .stat-value {
+    @apply text-white;
+  }
+  .stat-card-cyber .stat-label {
+    @apply text-gray-500;
+  }
+  .stat-card-cyber .stat-trend {
+    @apply text-gray-400;
+  }
+
+  /* ====== Holographic Text Effects ====== */
+  .text-holographic {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #eef2ff 0%, #5c7cd4 30%, #00f0ff 60%, #8b5cf6 100%);
+    background-size: 200% auto;
+    animation: shimmer 3s linear infinite;
+  }
+  .text-neon-cyan {
+          color: #00f0ff;
+          text-shadow: 0 0 10px rgba(0, 240, 255, 0.5), 0 0 20px rgba(0, 240, 255, 0.3);
+        }
+        .text-neon-gold {
+          color: #facc15;
+          text-shadow: 0 0 10px rgba(255, 215, 0, 0.4), 0 0 20px rgba(255, 215, 0, 0.2);
+        }
+        .text-gradient-brand {
+          @apply bg-clip-text text-transparent;
+          background-image: linear-gradient(135deg, #1b2a57 0%, #2d4aa3 100%);
+        }
+
+  /* ====== Glowing Borders ====== */
+  .glow-border-cyan {
+    box-shadow: 0 0 0 1px rgba(0, 240, 255, 0.2), 0 0 20px rgba(0, 240, 255, 0.1);
+  }
+  .glow-border-cyan:hover {
+    box-shadow: 0 0 0 1px rgba(0, 240, 255, 0.4), 0 0 30px rgba(0, 240, 255, 0.2);
+  }
+  .glow-border-brand {
+    box-shadow: 0 0 0 1px rgba(45, 74, 163, 0.3), 0 0 15px rgba(45, 74, 163, 0.1);
+  }
+
+  /* ====== Cyber Form Elements ====== */
+  .input-cyber {
+    @apply w-full px-4 py-2.5 rounded-xl outline-none transition-all duration-200 text-sm;
+    background: rgba(15, 26, 56, 0.4);
+    border: 1px solid rgba(45, 74, 163, 0.3);
+    color: #eef2ff;
+  }
+  .input-cyber:focus {
+    border-color: rgba(0, 240, 255, 0.5);
+    box-shadow: 0 0 0 3px rgba(0, 240, 255, 0.08), 0 0 20px rgba(0, 240, 255, 0.05);
+  }
+  .input-cyber::placeholder {
+    color: rgba(255, 255, 255, 0.25);
+  }
+  .select-cyber {
+    @apply input-cyber appearance-none cursor-pointer;
+  }
+  .textarea-cyber {
+    @apply input-cyber resize-none;
+  }
+  .label-cyber {
+    @apply block text-xs font-bold text-gray-400 uppercase tracking-wider mb-1.5;
+  }
+
+  /* ====== Cyber Buttons ====== */
+  .btn-cyber {
+    @apply btn relative overflow-hidden;
+    background: linear-gradient(135deg, rgba(0,240,255,0.15) 0%, rgba(45,74,163,0.3) 100%);
+    border: 1px solid rgba(0, 240, 255, 0.2);
+    color: #eef2ff;
+  }
+  .btn-cyber:hover {
+    border-color: rgba(0, 240, 255, 0.4);
+    box-shadow: 0 0 24px rgba(0, 240, 255, 0.15), inset 0 1px 0 rgba(255,255,255,0.1);
+  }
+  .btn-cyber::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(transparent, rgba(0,240,255,0.1), transparent 30%);
+    animation: spin 4s linear infinite;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .btn-cyber:hover::after {
+    opacity: 1;
+  }
+
+  /* ====== Cyber Badges ====== */
+  .badge-cyber {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider;
+    background: rgba(0, 240, 255, 0.1);
+    border: 1px solid rgba(0, 240, 255, 0.2);
+    color: #00f0ff;
+  }
+  .badge-cyber-green {
+    @apply badge-cyber;
+    background: rgba(0, 255, 136, 0.1);
+    border-color: rgba(0, 255, 136, 0.2);
+    color: #00ff88;
+  }
+  .badge-cyber-purple {
+    @apply badge-cyber;
+    background: rgba(139, 92, 246, 0.1);
+    border-color: rgba(139, 92, 246, 0.2);
+    color: #8b5cf6;
+  }
+  .badge-cyber-gold {
+    @apply badge-cyber;
+    background: rgba(255, 215, 0, 0.1);
+    border-color: rgba(255, 215, 0, 0.2);
+    color: #facc15;
+  }
+  .badge-cyber-red {
+    @apply badge-cyber;
+    background: rgba(255, 50, 50, 0.1);
+    border-color: rgba(255, 50, 50, 0.2);
+    color: #ff6464;
+  }
+
+  /* ====== Cyber Tabs ====== */
+  .tab-bar-cyber {
+    @apply flex p-1 rounded-xl border;
+    background: rgba(15, 26, 56, 0.4);
+    border-color: rgba(45, 74, 163, 0.2);
+  }
+  .tab-btn-cyber-active {
+    @apply px-5 py-2 rounded-lg font-semibold text-sm capitalize transition-all;
+    background: rgba(0, 240, 255, 0.15);
+    color: #00f0ff;
+    box-shadow: 0 0 16px rgba(0, 240, 255, 0.08);
+  }
+  .tab-btn-cyber-inactive {
+    @apply px-5 py-2 rounded-lg font-semibold text-sm capitalize transition-all;
+    color: rgba(255, 255, 255, 0.4);
+  }
+  .tab-btn-cyber-inactive:hover {
+    color: rgba(255, 255, 255, 0.7);
+    background: rgba(255, 255, 255, 0.03);
+  }
+
+  /* ====== Cyber Modals ====== */
+  .modal-cyber-overlay {
+    @apply fixed inset-0 z-50 flex items-center justify-center p-4;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(12px);
+  }
+  .modal-cyber-content {
+    @apply rounded-3xl w-full shadow-2xl animate-scale-in max-h-[90vh] overflow-y-auto border;
+    background: linear-gradient(135deg, #0f1a38 0%, #182234 100%);
+    border-color: rgba(45, 74, 163, 0.3);
+    box-shadow: 0 0 60px rgba(0, 240, 255, 0.06);
+  }
+  .modal-cyber-header {
+    @apply px-8 py-6 border-b flex justify-between items-center;
+    border-color: rgba(45, 74, 163, 0.15);
+  }
+
+  /* ====== Existing Components (kept for light theme) ====== */
+  .stat-card {
+    @apply bg-white p-6 rounded-2xl border border-gray-100 shadow-premium transition-all duration-200;
+  }
+  .stat-card:hover {
+    @apply shadow-premium-lg;
+  }
+  .stat-icon {
+    @apply p-2.5 rounded-xl border;
+  }
+  .stat-value {
+    @apply text-3xl font-black text-gray-900;
+  }
+  .stat-label {
+    @apply text-xs font-bold text-gray-400 uppercase tracking-widest;
+  }
+  .stat-trend {
+    @apply text-xs font-medium text-gray-500 flex items-center gap-1;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 font-semibold transition-all duration-150 rounded-xl focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-brand-600 text-white hover:bg-brand-700 focus:ring-brand-500 shadow-md shadow-brand-100;
+  }
+  .btn-secondary {
+    @apply btn bg-white text-gray-700 border border-gray-200 hover:bg-gray-50 hover:border-gray-300 focus:ring-gray-400;
+  }
+  .btn-ghost {
+    @apply btn text-gray-600 hover:text-gray-900 hover:bg-gray-100 focus:ring-gray-400;
+  }
+  .btn-danger {
+    @apply btn bg-red-600 text-white hover:bg-red-700 focus:ring-red-500;
+  }
+  .btn-sm { @apply px-3 py-1.5 text-xs; }
+  .btn-md { @apply px-4 py-2 text-sm; }
+  .btn-lg { @apply px-6 py-3 text-base; }
+  .btn-xl { @apply px-8 py-4 text-lg; }
+  
+  .badge {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider;
+  }
+  .badge-green { @apply badge bg-green-100 text-green-700; }
+  .badge-blue { @apply badge bg-blue-100 text-blue-700; }
+  .badge-yellow { @apply badge bg-yellow-100 text-yellow-700; }
+  .badge-red { @apply badge bg-red-100 text-red-700; }
+  .badge-gray { @apply badge bg-gray-100 text-gray-600; }
+  .badge-purple { @apply badge bg-purple-100 text-purple-700; }
+  .badge-orange { @apply badge bg-orange-100 text-orange-700; }
+
+  .input-field {
+    @apply w-full px-4 py-2.5 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all text-sm placeholder:text-gray-400;
+  }
+  .input-field-sm { @apply px-3 py-2 text-xs; }
+  .select-field { @apply input-field appearance-none cursor-pointer; }
+  .textarea-field { @apply input-field resize-none; }
+  .label { @apply block text-sm font-semibold text-gray-700 mb-1.5; }
+
+  .table-header { @apply px-6 py-4 text-xs font-bold text-gray-400 uppercase tracking-widest bg-gray-50/80; }
+  .table-cell { @apply px-6 py-4 text-sm; }
+  .table-row { @apply border-b border-gray-50 hover:bg-gray-50/50 transition-colors; }
+
+  .tab-bar { @apply flex bg-white p-1 rounded-xl border border-gray-200 shadow-sm; }
+  .tab-btn-active { @apply tab-btn bg-brand-600 text-white shadow-lg shadow-brand-100; }
+  .tab-btn-inactive { @apply tab-btn text-gray-500 hover:text-gray-900; }
+  .tab-btn { @apply px-5 py-2 rounded-lg font-semibold text-sm transition-all capitalize; }
+
+  .modal-overlay { @apply fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4; }
+  .modal-content { @apply bg-white rounded-3xl w-full shadow-2xl animate-scale-in max-h-[90vh] overflow-y-auto; }
+  .modal-header { @apply px-8 py-6 border-b border-gray-50 flex justify-between items-center; }
+  .modal-body { @apply p-8; }
+  .modal-footer { @apply px-8 py-6 bg-gray-50/50 border-t border-gray-50 flex justify-end gap-3 rounded-b-3xl; }
+
+  .page-container { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8 pb-20; }
+  .page-header { @apply flex flex-col md:flex-row justify-between items-start md:items-center gap-4; }
+  .page-title { @apply text-3xl font-bold text-gray-900; }
+  .page-subtitle { @apply text-gray-500 mt-1; }
+  .section-header { @apply flex items-center justify-between mb-6; }
+  .section-title { @apply text-lg font-bold text-gray-900 flex items-center gap-2; }
+
+  .skeleton { @apply bg-gradient-to-r from-gray-100 via-gray-50 to-gray-100 bg-[length:200%_100%] animate-shimmer rounded-xl; }
+  .spinner { @apply animate-spin rounded-full border-2 border-gray-200 border-t-brand-600; }
+  .spinner-lg { @apply spinner w-8 h-8; }
+  .spinner-sm { @apply spinner w-4 h-4; }
+
+  .search-wrapper { @apply relative; }
+  .search-icon { @apply absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5 pointer-events-none; }
+  .search-input { @apply w-full pl-10 pr-4 py-3 bg-white border border-gray-200 rounded-xl focus:ring-2 focus:ring-brand-500 outline-none transition-all text-sm placeholder:text-gray-400; }
+
+  .empty-state { @apply flex flex-col items-center justify-center py-16 text-center; }
+  .empty-icon { @apply w-16 h-16 bg-gray-50 rounded-full flex items-center justify-center mx-auto mb-4 text-gray-300; }
+  .empty-title { @apply text-lg font-bold text-gray-900 mb-1; }
+  .empty-text { @apply text-gray-500 max-w-sm mx-auto mb-6; }
+
+  .alert { @apply p-4 rounded-xl text-sm font-medium; }
+  .alert-success { @apply alert bg-green-50 text-green-700 border border-green-100; }
+  .alert-error { @apply alert bg-red-50 text-red-600 border border-red-100; }
+  .alert-info { @apply alert bg-blue-50 text-blue-700 border border-blue-100; }
+  .alert-warning { @apply alert bg-yellow-50 text-yellow-700 border border-yellow-100; }
+
+  /* ====== Animated Background Utilities ====== */
+  .cyber-grid-bg {
+    background-image: 
+      linear-gradient(rgba(45,74,163,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(45,74,163,0.06) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+  .cyber-grid-bg-sm {
+    background-image: 
+      linear-gradient(rgba(45,74,163,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(45,74,163,0.05) 1px, transparent 1px);
+    background-size: 30px 30px;
+  }
+  .cyber-dots-bg {
+    background-image: radial-gradient(rgba(45,74,163,0.15) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  /* Gradient orb for background decoration */
+  .gradient-orb {
+    @apply absolute rounded-full blur-3xl opacity-20 pointer-events-none;
+  }
+  .orb-blue {
+    @apply gradient-orb bg-blue-600;
+    width: 400px;
+    height: 400px;
+  }
+  .orb-cyan {
+    @apply gradient-orb bg-cyan-500;
+    width: 300px;
+    height: 300px;
+  }
+  .orb-purple {
+    @apply gradient-orb bg-purple-600;
+    width: 350px;
+    height: 350px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .bg-cyber-grid {
+    background-image: 
+      linear-gradient(rgba(45,74,163,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(45,74,163,0.06) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+}

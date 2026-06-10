@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://localhost:5173",
+      "localStorage": [
+        {
+          "name": "sb-zwcoqkkzudewuhzhsfkc-auth-token",
+          "value": "{\"access_token\":\"eyJhbGciOiJFUzI1NiIsImtpZCI6IjNmMzQ1MDYyLWY1YmMtNDc4ZS1hOWViLTE1MWRlMmRlZDBlYyIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL3p3Y29xa2t6dWRld3VoemhzZmtjLnN1cGFiYXNlLmNvL2F1dGgvdjEiLCJzdWIiOiI4MGQzMTc1Zi1lMzM0LTQ3MmUtYWJiMy1lYjY1YmI4NTUzZGYiLCJhdWQiOiJhdXRoZW50aWNhdGVkIiwiZXhwIjoxNzgxMDczOTgzLCJpYXQiOjE3ODEwNzAzODMsImVtYWlsIjoidGVzdC1tZW1iZXJAYnJvdGhlcmhvb2RuYXRpb24uY29tIiwicGhvbmUiOiIiLCJhcHBfbWV0YWRhdGEiOnsicHJvdmlkZXIiOiJlbWFpbCIsInByb3ZpZGVycyI6WyJlbWFpbCJdfSwidXNlcl9tZXRhZGF0YSI6eyJlbWFpbF92ZXJpZmllZCI6dHJ1ZX0sInJvbGUiOiJhdXRoZW50aWNhdGVkIiwiYWFsIjoiYWFsMSIsImFtciI6W3sibWV0aG9kIjoicGFzc3dvcmQiLCJ0aW1lc3RhbXAiOjE3ODEwNzAzODN9XSwic2Vzc2lvbl9pZCI6IjBkOTgzZjZhLWRiOWYtNDkzYS1iNGM3LTIzMTExZDE5ZDk0OCIsImlzX2Fub255bW91cyI6ZmFsc2V9.CHKLMrSJGiFh0BDwHpTjycwDq4D9fU-wkGjqgL30g3XyZ1SaNbVlm-thOEJ8o4Mu_4BHrx_c8OplINQh870Ymg\",\"token_type\":\"bearer\",\"expires_in\":3600,\"expires_at\":1781073983,\"refresh_token\":\"vddraxgwhhhi\",\"user\":{\"id\":\"80d3175f-e334-472e-abb3-eb65bb8553df\",\"aud\":\"authenticated\",\"role\":\"authenticated\",\"email\":\"test-member@brotherhoodnation.com\",\"email_confirmed_at\":\"2026-06-10T04:56:44.737627Z\",\"phone\":\"\",\"confirmed_at\":\"2026-06-10T04:56:44.737627Z\",\"last_sign_in_at\":\"2026-06-10T05:46:23.824903787Z\",\"app_metadata\":{\"provider\":\"email\",\"providers\":[\"email\"]},\"user_metadata\":{\"email_verified\":true},\"identities\":[{\"identity_id\":\"86912a43-242e-4d62-98b0-47a98e2155a0\",\"id\":\"80d3175f-e334-472e-abb3-eb65bb8553df\",\"user_id\":\"80d3175f-e334-472e-abb3-eb65bb8553df\",\"identity_data\":{\"email\":\"test-member@brotherhoodnation.com\",\"email_verified\":false,\"phone_verified\":false,\"sub\":\"80d3175f-e334-472e-abb3-eb65bb8553df\"},\"provider\":\"email\",\"last_sign_in_at\":\"2026-06-10T04:56:44.736089Z\",\"created_at\":\"2026-06-10T04:56:44.736138Z\",\"updated_at\":\"2026-06-10T04:56:44.736138Z\",\"email\":\"test-member@brotherhoodnation.com\"}],\"created_at\":\"2026-06-10T04:56:44.734657Z\",\"updated_at\":\"2026-06-10T05:46:23.839115Z\",\"is_anonymous\":false},\"weak_password\":null}"
+        }
+      ]
+    }
+  ]
+}

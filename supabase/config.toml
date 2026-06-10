@@ -1,0 +1,70 @@
+[project]
+name = "brotherhood-nation"
+
+[auth]
+enabled = true
+# Ensure new users confirm email (can be disabled for dev)
+email_confirm_required = false
+
+# URL configuration
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:3000"]
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public"]
+
+[db]
+migration_dir = "supabase/migrations"
+
+[analytics]
+enabled = false
+
+# ============================================================================
+# Edge Functions Configuration
+# ============================================================================
+
+[edge_functions]
+enabled = true
+include = [
+  "join-chapter",
+  "approve-member",
+  "affiliate-application",
+  "schedule-meeting",
+  "update-meeting-status",
+  "create-referral",
+  "update-referral-status",
+  "referral-stats",
+  "create-event",
+  "update-event",
+  "event-rsvp",
+  "manage-opportunity",
+  "approve-opportunity",
+  "manage-project",
+  "manage-project-member",
+  "project-tasks",
+  "create-stripe-checkout",
+  "stripe-webhook",
+  "manage-subscription",
+  "affiliate-stats",
+  "manage-chapter",
+  "admin-stats",
+  "admin-manage",
+  "admin-applications"
+]
+
+# ============================================================================
+# Storage Configuration
+# ============================================================================
+
+[storage]
+enabled = true
+
+# ============================================================================
+# Realtime Configuration
+# ============================================================================
+
+[realtime]
+enabled = true
