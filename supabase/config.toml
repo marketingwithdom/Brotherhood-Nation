@@ -1,5 +1,7 @@
 [project]
 name = "brotherhood-nation"
+# Production project ref
+id = "uqweleivcsqyjbhmfwmh"
 
 [auth]
 enabled = true

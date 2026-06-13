@@ -45,7 +45,7 @@ const AffiliatePortal = () => {
       const orgId = roles.find(r => r.role === 'affiliate')?.org_id;
       if (!orgId && !roles.some(r => r.role === 'platform_admin')) throw new Error('No organization found');
       const action = selectedChapter ? 'update' : 'create';
-      await manageChapter({ action, ...chapterForm, org_id: orgId, chapter_id: selectedChapter?.id });
+      await manageChapter({ action, ...chapterForm, org_id: orgId || undefined, chapter_id: selectedChapter?.id });
       await fetchData();
       setShowChapterModal(false);
       resetForm();
